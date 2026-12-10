@@ -1,0 +1,11 @@
+{
+	"name": "offline-bills-storage",
+	"version": "1.0.0",
+	"private": true,
+	"type": "module",
+	"description": "离线单据本地库：双写并存、可断点续跑的分批搬迁与性能基准",
+	"scripts": {
+		"test": "node --no-warnings --test test/*.test.js",
+		"bench": "node --no-warnings bench/bench.js"
+	}
+}
